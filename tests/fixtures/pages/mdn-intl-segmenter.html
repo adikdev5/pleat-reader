@@ -1,0 +1,108 @@
+<!doctype html>
+<!-- Source: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter -->
+<html lang="en-US">
+<head><meta charset="utf-8"><title>Intl.Segmenter</title></head>
+<body><article>
+<mdn-survey></mdn-survey>
+<h1>Intl.Segmenter</h1>
+<details>
+<summary>
+        
+        
+          Baseline
+        
+        Widely available
+        
+        
+                
+                      
+                    
+                      
+                    
+                      
+                    
+              
+        
+      </summary>
+<p>This feature is well established and works across many devices and browser versions. It’s been available across browsers since April 2024.</p>
+<ul>
+<li>
+            
+              See full compatibility
+            
+          </li>
+<li>
+            
+              Learn more
+            
+          </li>
+</ul>
+</details><!--?-->
+<p>The <strong><code>Intl.Segmenter</code></strong> object enables locale-sensitive text segmentation, enabling you to get meaningful items (graphemes, words or sentences) from a string.</p>
+<!--lit-part J1rEYwaybRw=--><!--lit-node 0--><h2><!--lit-node 1-->Try it</h2><!--/lit-part-->
+<interactive-example></interactive-example>
+<pre><code>const segmenterFr = new Intl.Segmenter("fr", { granularity: "word" });
+const string = "Que ma joie demeure";
+const iterator = segmenterFr.segment(string)[Symbol.iterator]();
+console.log(iterator.next().value.segment);
+// Expected output: 'Que'
+console.log(iterator.next().value.segment);
+// Expected output: ' '
+</code></pre>
+<!--lit-part EkuXYRkemHw=--><!--lit-node 0--><h2><!--lit-node 1-->Constructor</h2><!--/lit-part-->
+<dl>
+<dt><code>Intl.Segmenter()</code></dt>
+<dd>
+<p>Creates a new <code>Intl.Segmenter</code> object.</p>
+</dd>
+</dl>
+<!--lit-part ca3E74a70dc=--><!--lit-node 0--><h2><!--lit-node 1-->Static methods</h2><!--/lit-part-->
+<dl>
+<dt><code>Intl.Segmenter.supportedLocalesOf()</code></dt>
+<dd>
+<p>Returns an array containing those of the provided locales that are supported without having to fall back to the runtime's default locale.</p>
+</dd>
+</dl>
+<!--lit-part Strh8kFoKX4=--><!--lit-node 0--><h2><!--lit-node 1-->Instance properties</h2><!--/lit-part-->
+<p>These properties are defined on <code>Intl.Segmenter.prototype</code> and shared by all <code>Intl.Segmenter</code> instances.</p>
+<dl>
+<dt><code>Intl.Segmenter.prototype.constructor</code></dt>
+<dd>
+<p>The constructor function that created the instance object. For <code>Intl.Segmenter</code> instances, the initial value is the <code>Intl.Segmenter</code> constructor.</p>
+</dd>
+<dt><code>Intl.Segmenter.prototype[Symbol.toStringTag]</code></dt>
+<dd>
+<p>The initial value of the <code>[Symbol.toStringTag]</code> property is the string <code>"Intl.Segmenter"</code>. This property is used in <code>Object.prototype.toString()</code>.</p>
+</dd>
+</dl>
+<!--lit-part UnXTIHS8z7o=--><!--lit-node 0--><h2><!--lit-node 1-->Instance methods</h2><!--/lit-part-->
+<dl>
+<dt><code>Intl.Segmenter.prototype.resolvedOptions()</code></dt>
+<dd>
+<p>Returns a new object with properties reflecting the locale and granularity options computed during initialization of this <code>Intl.Segmenter</code> object.</p>
+</dd>
+<dt><code>Intl.Segmenter.prototype.segment()</code></dt>
+<dd>
+<p>Returns a new iterable <code>Segments</code> instance representing the segments of a string according to the locale and granularity of this <code>Intl.Segmenter</code> instance.</p>
+</dd>
+</dl>
+<!--lit-part cjTOnCoGGWc=--><!--lit-node 0--><h2><!--lit-node 1-->Examples</h2><!--/lit-part-->
+<!--?-->
+<!--lit-part RmAi1dhOOGU=--><!--lit-node 0--><h3><!--lit-node 1-->Basic usage and difference from String.prototype.split()</h3><!--/lit-part-->
+<p>If we were to use <code>String.prototype.split(" ")</code> to segment a text in words, we would not get the correct result if the locale of the text does not use whitespaces between words (which is the case for Japanese, Chinese, Thai, Lao, Khmer, Myanmar, etc.).</p>
+js<pre><code>const str = "我是一只猫。名字叫狸猫。";
+console.table(str.split(" "));
+// ['我是一只猫。名字叫狸猫。']
+// The two sentences are not correctly segmented.
+</code></pre>
+js<pre><code>const str = "我是一只猫。名字叫狸猫。";
+const segmenterZh = new Intl.Segmenter("zh-CN", { granularity: "word" });
+const segments = segmenterZh.segment(str);
+console.table(Array.from(segments));
+// [{segment: '我', index: 0, input: '我是一只猫。名字叫狸猫。', isWordLike: true},
+// etc.
+// ]
+</code></pre>
+<!--lit-part s915xX5HiM4=--><!--lit-node 0-->
+</article></body>
+</html>

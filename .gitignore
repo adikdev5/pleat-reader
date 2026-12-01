@@ -1,0 +1,14 @@
+node_modules/
+dist/
+# Files macOS and Windows add to folders.
+.DS_Store
+Thumbs.db
+desktop.ini
+# Personal editor settings; the shared extension recommendations are committed.
+.vscode/*
+!.vscode/extensions.json
+*.tsbuildinfo
+.playwright-mcp/
+test-results/
+*.zip
+tests/fixtures/pages-local/

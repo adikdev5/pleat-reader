@@ -1,0 +1,2 @@
+# Store text with LF line endings and check it out with LF on every OS, as Prettier writes it.
+* text=auto eol=lf

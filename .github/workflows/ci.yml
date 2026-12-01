@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  # PR runs test the PR merged into main, so there is no separate push-to-main run.
+  pull_request:
+  # The Release workflow runs these checks before publishing.
+  workflow_call:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # ESLint with SonarJS: errors fail the build; complexity warnings are reported.
+      - name: Lint
+        run: npm run lint
+
+      - name: Formatting
+        run: npm run format:check
+
+      - name: Dead code
+        run: npm run lint:dead-code
+
+      - name: Unit tests
+        run: npm test
+
+      # Version sync, svelte-check, tsc, the Chrome build, and the bundle check.
+      - name: Build
+        run: npm run build
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Browser tests
+        run: npm run test:browser
+
+      - name: Upload browser test results
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-results
+          path: test-results/
+          if-no-files-found: ignore

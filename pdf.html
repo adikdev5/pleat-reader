@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="preload" href="/fonts/Lexend.ttf" as="font" type="font/ttf" crossorigin />
+    <title>Open PDF · Pleat Reader</title>
+  </head>
+  <body>
+    <main>
+      <header class="brand">
+        <img src="/icons/pleat-reader-logo.svg" width="34" height="40" alt="" />
+        <div>
+          <strong>Pleat Reader</strong>
+          <p>Break through the wall of text.</p>
+        </div>
+      </header>
+      <h1>Turn dense PDFs into focused reading.</h1>
+      <p class="intro">Open a document in Reader view, with adjustable text and read-aloud controls.</p>
+      <form id="open-form">
+        <label for="file">Choose a PDF from your device</label
+        ><input id="file" type="file" accept="application/pdf,.pdf" />
+        <span class="or">or use a link</span>
+        <label for="url">PDF address</label><input id="url" type="url" placeholder="https://example.com/document.pdf" />
+        <details>
+          <summary>Password-protected PDF?</summary>
+          <label for="password">Document password</label><input id="password" type="password" autocomplete="off" />
+        </details>
+        <button id="open" type="submit">Open in Reader view</button
+        ><button id="cancel" type="button" hidden>Cancel loading</button>
+      </form>
+      <p id="status" role="status" aria-live="polite">
+        PDFs are processed on this device. Choose a file or paste a PDF link.
+      </p>
+      <p class="note">
+        Read aloud uses your browser’s voices. An online voice may send text to its provider. Choose a device voice or
+        turn off text to speech to keep the text on this device.
+      </p>
+    </main>
+    <script type="module" src="/src/pdf/main.ts"></script>
+  </body>
+</html>

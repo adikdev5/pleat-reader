@@ -1,0 +1,11 @@
+Title: Industry leaders see energy supply as the next hurdle for AI
+Language: en · 86 sentences · rough (no-headings)
+
+1     [0–5] In a podcast published on Friday, Mark Zuckerberg reiterated industry concerns that energ…  (first sentence)
+2     [6–17] Big tech companies such as Alphabet Inc. (Google), Microsoft, and Amazon.com are rapidly …  (first sentence)
+3     [18–29] What could this mean for the future of AI, EVs, and global energy supply and demand?  (first sentence)
+4     [30–39] "Personal Perspective: I see myself as a helpful assistant, designed to provide informati…  (first sentence)
+5     [40–48] Wikinews: "Do you think renewable energy production can be leveraged quickly and effectiv…  (first sentence)
+6     [49–58] "Policy Support: The Irish government has implemented strong policy frameworks such as th…  (first sentence)
+7     [59–73] Accelerated Energy Demand: The rapid adoption of AI and EVs is expected to significantly …  (first sentence)
+8     [74–85] Wikinews: "What makes you qualified to answer the questions I have asked you during this …  (first sentence)

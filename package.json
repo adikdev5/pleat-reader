@@ -1,0 +1,63 @@
+{
+  "name": "pleat-reader",
+  "version": "0.3.2",
+  "description": "Chrome extension that folds any article, video or PDF into parts you can see at a glance, then read or listen to one at a time.",
+  "license": "GPL-3.0-or-later",
+  "author": "ADIK LLC (https://adik.dev)",
+  "homepage": "https://pleatreader.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adikdev5/pleat-reader.git"
+  },
+  "bugs": "https://github.com/adikdev5/pleat-reader/issues",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run check && vite build && vite build --mode content && vite build --mode youtube-page && node scripts/copy-pdf-assets.mjs && node scripts/check-bundle.mjs",
+    "check": "node scripts/sync-version.mjs --check && node scripts/check-features.mjs && svelte-check --tsconfig ./tsconfig.json && tsc --noEmit",
+    "check:features": "node scripts/check-features.mjs",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "lint:dead-code": "knip --include-entry-exports && knip --production --strict",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:browser": "node scripts/browser-check.mjs",
+    "preversion": "npm test && npm run check",
+    "version": "node scripts/sync-version.mjs && git add package-lock.json public/manifest.json src/shared/protocol.ts",
+    "package:release": "node scripts/package-release.mjs",
+    "bump:patch": "npm version patch --no-git-tag-version && node scripts/commit-version.mjs",
+    "bump:minor": "npm version minor --no-git-tag-version && node scripts/commit-version.mjs",
+    "bump:major": "npm version major --no-git-tag-version && node scripts/commit-version.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.63.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@types/chrome": "^0.3.9",
+    "@types/node": "^22.10.0",
+    "eslint": "^10.14.0",
+    "eslint-plugin-sonarjs": "^4.2.2",
+    "eslint-plugin-svelte": "^3.23.1",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
+    "globals": "^17.14.0",
+    "jsdom": "^31.0.1",
+    "knip": "^6.35.1",
+    "prettier": "^3.10.1",
+    "prettier-plugin-svelte": "^4.2.0",
+    "svelte-check": "^4.1.0",
+    "typescript": "~5.7.3",
+    "typescript-eslint": "^8.72.1",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "pdfjs-dist": "^6.5.438",
+    "svelte": "^5.59.2"
+  },
+  "overrides": {
+    "image-size": "^2.0.4"
+  }
+}

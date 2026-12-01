@@ -1,0 +1,52 @@
+name: Bug report
+description: Something Pleat Reader does wrong on a page, video or PDF.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. Please don't paste text from private pages or documents, or your Gemini key.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open https://example.com/article
+        2. Open the side panel and choose Reader view
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page, video or PDF address
+      description: Only if it is public. Contents problems are much easier to fix with the page.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - Contents (side panel)
+        - On page
+        - Reader view
+        - Read aloud
+        - YouTube video
+        - PDF reader
+        - Split with AI or Points
+        - Settings
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Pleat Reader and Chrome versions
+      description: Pleat Reader's version is in chrome://extensions; Chrome's is in chrome://version.
+      placeholder: Pleat Reader 0.3.1, Chrome 142
+    validations:
+      required: true

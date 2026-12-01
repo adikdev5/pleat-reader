@@ -1,0 +1,11 @@
+Title: Intl.Segmenter
+Language: en-US · 29 sentences · not rough
+
+1     [0–5] This feature is well established and works across many devices and browser versions.  (first sentence)
+2     [6–6] Try it
+3     [7–9] Constructor
+4     [10–12] Static methods
+5     [13–20] Instance properties
+6     [21–25] Instance methods
+7     [26–28] Examples
+    7.1   [27–28] Basic usage and difference from String.prototype.split()

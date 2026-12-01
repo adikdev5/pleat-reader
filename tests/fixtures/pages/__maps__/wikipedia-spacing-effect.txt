@@ -1,0 +1,15 @@
+Title: Spacing effect
+Language: en · 115 sentences · rough (long-sections)
+
+1     [0–8] The spacing effect demonstrates that learning is more effective when study sessions are s…  (first sentence)
+2     [9–74] Causes
+    2.1   [18–43] Semantic priming
+    2.2   [44–55] Encoding variability
+    2.3   [56–66] Study-phase retrieval theory
+    2.4   [67–71] Deficient processing
+    2.5   [72–74] Retrieval effort hypothesis
+3     [75–114] Practical applications and long-term retention
+    3.1   [76–88] Advertising
+    3.2   [89–98] Application in education
+    3.3   [99–107] Learning and pedagogy
+    3.4   [108–114] Lag effect

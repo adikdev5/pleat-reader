@@ -1,0 +1,97 @@
+{
+  "manifest_version": 3,
+  "name": "Pleat Reader",
+  "short_name": "Pleat",
+  "version": "0.3.2",
+  "description": "Fold any article, video or PDF into bite-size parts. See the whole at a glance, then read or listen to just the part you need.",
+  "homepage_url": "https://pleatreader.com",
+  "minimum_chrome_version": "120",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "sidePanel",
+    "tabs"
+  ],
+  "action": {
+    "default_title": "Pleat Reader",
+    "default_icon": {
+      "16": "icons/pleat-reader-16.png",
+      "32": "icons/pleat-reader-32.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "commands": {
+    "open-side-panel": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "Open Pleat Reader beside this page"
+    },
+    "read-block": {
+      "suggested_key": {
+        "default": "Alt+Shift+R"
+      },
+      "description": "Read the outlined block aloud, or pause and resume it (On page and Reader view)"
+    },
+    "block-points": {
+      "suggested_key": {
+        "default": "Alt+Shift+O"
+      },
+      "description": "Show the outlined block as Points (AI)"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "file:///*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "fonts/Lexend.ttf",
+        "fonts/*.woff2"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "youtube-page.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "icons": {
+    "16": "icons/pleat-reader-16.png",
+    "32": "icons/pleat-reader-32.png",
+    "48": "icons/pleat-reader-48.png",
+    "128": "icons/pleat-reader-128.png"
+  }
+}

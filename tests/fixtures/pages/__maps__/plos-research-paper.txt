@@ -1,0 +1,16 @@
+Title: The anisotropy of personal space
+Language: en · 250 sentences · rough (long-sections)
+
+1     [0–17] Abstract
+2     [18–72] Introduction
+    2.1   [29–48] Measuring and conceptualizing PS
+    2.2   [49–72] IPD and discomfort
+3     [73–137] Method
+    3.1   [74–81] Sample
+    3.2   [82–95] Design and stimuli
+    3.3   [96–119] Procedure
+    3.4   [120–137] Statistical analysis
+4     [138–198] Results
+    4.1   [139–152] Reliability of the stop-distance tasks
+    4.2   [153–198] Construct validity
+5     [199–249] Discussion

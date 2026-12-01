@@ -1,0 +1,7 @@
+Title: Complexity Science: 1 Introduction
+Language: en · 22 sentences · rough (no-headings)
+
+1     0:00 [0–4] Complexity science is a new approach or method to science that has arisen over the past f…  (first sentence)
+2     0:56 [5–10] The Newtonian paradigm is a whole way of seeing the world that describing phenomena as th…  (first sentence)
+3     2:15 [11–15] Out side of science the world has also become very different from the one Newton lived in…  (first sentence)
+4     3:32 [16–21] This new theoretical framework is combined with new methods such as agent based modeling.  (first sentence)

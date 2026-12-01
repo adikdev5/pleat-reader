@@ -1,0 +1,56 @@
+/* Reading settings' layout, shared by its groups: they take the place of Contents under the mode bar, as
+   white cards straight on the panel's paper, each group named in bold, so groups don't run together and
+   nothing sits on top of anything. The controls in them are the panel's own (panel.css). */
+@scope (.settings) {
+  .note {
+    color: var(--u-muted);
+    font-size: 12.5px;
+  }
+  .label {
+    font-weight: 500;
+  }
+  .card {
+    display: grid;
+    gap: 14px;
+    padding: 14px 16px 16px;
+    background: var(--u-surface);
+    border: 1px solid var(--u-line);
+    border-radius: 16px;
+  }
+  .tile {
+    flex: none;
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: var(--u-accent-soft);
+    color: var(--u-accent);
+  }
+  .name {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .what {
+    flex: 1;
+    min-width: 0;
+    display: grid;
+    gap: 2px;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .field {
+    display: grid;
+    gap: 8px;
+  }
+  input[type='range'] {
+    width: 100%;
+    margin: 0;
+    accent-color: var(--u-accent);
+  }
+}

@@ -1,0 +1,11 @@
+# Generated, vendored or written by scripts
+dist/
+test-results/
+.playwright-mcp/
+package-lock.json
+package.json
+public/
+# Reviewed fixtures, kept byte-for-byte
+tests/fixtures/
+# Markdown is hand-wrapped; docs/FEATURES.md is parsed by scripts/check-features.mjs
+*.md

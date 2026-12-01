@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "src/pdf/worker.ts!",
+    "src/content/index.ts!",
+    "src/content/youtube-page-entry.ts!",
+    "scripts/save-page.mjs"
+  ],
+  "project": ["src/**/*.{ts,svelte}!", "tests/**/*.ts", "scripts/**/*.mjs", "*.config.{js,ts}"]
+}

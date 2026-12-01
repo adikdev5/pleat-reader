@@ -1,0 +1,20 @@
+name: Feature idea
+description: A change to how Pleat Reader works. Please agree on it here before writing code.
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What gets in the way of your reading
+      description: The situation and the difficulty, before any solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like Pleat Reader to do
+  - type: input
+    id: features
+    attributes:
+      label: Related features
+      description: IDs from docs/FEATURES.md, if you know them (for example READER-05).

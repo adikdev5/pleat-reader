@@ -1,0 +1,20 @@
+Title: Using the GOV.UK ID Check app
+Language: en · 96 sentences · not rough
+
+1     [0–8] The GOV.UK ID Check app is for proving your identity when you:  (first sentence)
+2     [9–26] What you’ll need
+    2.1   [15–22] Types of photo ID you can use in the app
+    2.2   [23–26] If your photo ID has expired
+3     [27–33] Downloading the app
+4     [34–37] Scanning the QR codes
+5     [38–56] Linking the GOV.UK ID Check app to GOV.UK
+    5.1   [44–46] If you’re using a computer or tablet
+    5.2   [47–50] If you’re using a smartphone
+    5.3   [51–56] If you’re struggling to link the app to GOV.UK
+6     [57–85] How to scan your photo ID
+    6.1   [58–64] If you’re using a UK driving licence
+    6.2   [65–71] If you’re using a passport
+    6.3   [72–76] If you’re using a BRP
+    6.4   [77–85] Scanning the biometric chip in your passport or BRP
+7     [86–91] Scanning your face
+8     [92–95] What to do if the identity check on the app does not work

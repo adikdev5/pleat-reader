@@ -1,0 +1,7 @@
+Title: GOV.UK Pay at 10: how it started and how it's going
+Language: en · 53 sentences · rough (long-sections)
+
+1     [0–6] 10 years ago, GDS launched GOV.UK Pay, one of its flagship platforms used by public secto…  (first sentence)
+2     [7–25] How it started
+3     [26–42] How it's going
+4     [43–52] The future
